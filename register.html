@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RetailSPORTS - Crea un account per salvare preferenze, carrello e monitorare gli ordini.">
+  <meta name="keywords" content="registrati, crea account, RetailSPORTS">
+  <title>RetailSPORTS - Registrati</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenuto-principale">Salta al contenuto principale</a>
+  <header>
+    <div class="header-container">
+      <a href="index.html" class="logo">⚡ RetailSPORTS</a>
+      <nav aria-label="Navigazione principale" class="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="categorie.html">Categorie</a></li>
+          <li><a href="prodotti.html">Prodotti</a></li>
+          <li><a href="servizi.html">Servizi</a></li>
+                    <li><a href="chi-siamo.html">Chi Siamo</a></li>
+          <li><a href="servizi.html#servizi">Spedizioni e Servizi</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contatti.html">Contatti</a></li>
+        </ul>
+      </nav>
+      <div class="auth-links">
+        <a href="login.html" class="auth-cta">Area Utente</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenuto-principale">
+    <section class="page-header">
+      <div class="container">
+        <h1>Crea il tuo account</h1>
+        <p>Registra un profilo RetailSPORTS per ottenere offerte personalizzate, tracciare gli ordini e salvare i tuoi carrelli.</p>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="auth-card auth-card--split">
+        <div class="auth-card__intro">
+          <span class="auth-pill">Nuovo account</span>
+          <h2>Un profilo RetailSPORTS, tutti i tuoi vantaggi</h2>
+          <p class="auth-copy">Iscriviti per salvare carrelli, ricevere consigli personalizzati e tenere sotto controllo le spedizioni in ogni momento.</p>
+          <ul class="register-perks">
+            <li><span>✓</span> Cronologia ordini sempre disponibile</li>
+            <li><span>✓</span> Offerte esclusive e anteprime sui nuovi arrivi</li>
+            <li><span>✓</span> Preferiti sincronizzati tra tutti i dispositivi</li>
+          </ul>
+          <p class="form-note">Demo educativa: i dati restano nel tuo browser e puoi rimuoverli in qualsiasi momento.</p>
+        </div>
+        <form class="auth-card__form" action="utente.html" method="GET" data-register-form novalidate>
+          <fieldset>
+            <legend>Dati personali</legend>
+            <label for="register-name">Nome</label>
+            <input type="text" id="register-name" name="name" required placeholder="Nome e Cognome">
+
+            <label for="register-email">Email</label>
+            <input type="email" id="register-email" name="email" required placeholder="nome@esempio.com">
+
+            <label for="register-password">Password</label>
+            <input type="password" id="register-password" name="password" required placeholder="Crea una password">
+
+            <label for="register-confirm">Conferma Password</label>
+            <input type="password" id="register-confirm" name="confirm_password" required placeholder="Ripeti la password">
+
+            <button type="submit" class="btn auth-submit">Crea account</button>
+          </fieldset>
+          <p class="form-feedback" data-form-feedback aria-live="polite" hidden></p>
+        </form>
+      </div>
+      <p class="auth-switch">Hai già un account? <a href="login.html">Accedi</a></p>
+    </section>
+  </main>
+
+  <footer id="contatti">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>RetailSPORTS</h3>
+        <p>Il tuo partner per lo sport dal 2010. Qualità, passione e prestazioni.</p>
+        <div class="social-links">
+          <a href="#" title="Facebook">f</a>
+          <a href="#" title="Instagram">📷</a>
+          <a href="#" title="Twitter">🐦</a>
+          <a href="#" title="YouTube">▶</a>
+        </div>
+      </div>
+
+      <div class="footer-section">
+        <h3>Link Utili</h3>
+        <ul>
+                    <li><a href="chi-siamo.html">Chi Siamo</a></li>
+          <li><a href="servizi.html#servizi">Spedizioni e Servizi</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="termini.html">Termini e Condizioni</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Categorie</h3>
+        <ul>
+          <li><a href="categorie.html#calcio">Calcio</a></li>
+          <li><a href="categorie.html#basket">Basket</a></li>
+          <li><a href="categorie.html#running">Running</a></li>
+          <li><a href="categorie.html#fitness">Fitness</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Contatti</h3>
+        <ul>
+          <li>📧 info@sportspro.it</li>
+          <li>📞 +39 02 1234567</li>
+          <li>📍 Via dello Sport 123, Milano</li>
+          <li>⏰ Lun-Sab: 9:00-19:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 - Francesco Chifari - RetailSPORTS Tutti i diritti riservati. | <a href="privacy.html">Privacy Policy</a> | <a href="termini.html">Termini e Condizioni</a></p>
+    </div>
+  </footer>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

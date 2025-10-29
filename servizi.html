@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RetailSPORTS - Il tuo negozio di articoli sportivi online. Abbigliamento, attrezzature e accessori per ogni sport.">
+  <meta name="keywords" content="sport, articoli sportivi, abbigliamento sportivo, attrezzature">
+  <title>RetailSPORTS - Servizi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <a href="index.html" class="logo">⚡ RetailSPORTS</a>
+      <nav aria-label="Navigazione principale" class="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="categorie.html">Categorie</a></li>
+          <li><a href="prodotti.html">Prodotti</a></li>
+          <li><a href="servizi.html" aria-current="page">Servizi</a></li>
+                    <li><a href="chi-siamo.html">Chi Siamo</a></li>
+          <li><a href="servizi.html#servizi">Spedizioni e Servizi</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contatti.html">Contatti</a></li>
+        </ul>
+      </nav>
+      <div class="auth-links">
+        <a href="login.html" class="auth-cta">Area Utente</a>
+      </div>
+    </div>
+  </header>
+
+<main id="contenuto-principale">
+  <section class="page-header">
+    <div class="container">
+      <h1>Servizi dedicati agli sportivi</h1>
+      <p>Dalla consulenza personalizzata alla community, ecco come accompagniamo ogni atleta.</p>
+    </div>
+  </section>
+
+  <section class="newsletter" id="newsletter">
+    <div class="container">
+      <h2>Iscriviti alla Newsletter</h2>
+      <p>Ricevi offerte esclusive e novità direttamente nella tua email</p>
+      <form class="newsletter-form" action="/subscribe" method="POST">
+        <div class="newsletter-fieldsets">
+          <fieldset class="newsletter-fieldset">
+            <legend>Informazioni Personali</legend>
+            <label for="nome-news">Nome</label>
+            <input type="text" id="nome-news" name="nome" required>
+            <label for="cognome-news">Cognome</label>
+            <input type="text" id="cognome-news" name="cognome" required>
+            <label for="email-news">Email</label>
+            <input type="email" id="email-news" name="email" required>
+            <label for="sport-news">Sport Preferito</label>
+            <select id="sport-news" name="sport">
+              <option value="">Seleziona uno sport</option>
+              <option value="calcio">Calcio</option>
+              <option value="basket">Basket</option>
+              <option value="running">Running</option>
+              <option value="tennis">Tennis</option>
+              <option value="fitness">Fitness</option>
+              <option value="ciclismo">Ciclismo</option>
+            </select>
+          </fieldset>
+          <fieldset class="newsletter-fieldset">
+            <legend>Preferenze di Comunicazione</legend>
+            <p>Scegli gli argomenti che desideri ricevere:</p>
+            <div class="newsletter-checkbox-group">
+              <label for="offerte-news">
+                <input type="checkbox" id="offerte-news" name="offerte" value="offerte">
+                Offerte Speciali
+              </label>
+              <label for="novita-news">
+                <input type="checkbox" id="novita-news" name="novita" value="novita">
+                Nuovi Prodotti
+              </label>
+              <label for="eventi-news">
+                <input type="checkbox" id="eventi-news" name="eventi" value="eventi">
+                Eventi Sportivi
+              </label>
+            </div>
+          </fieldset>
+          <fieldset class="newsletter-fieldset">
+            <legend>Consenso</legend>
+            <div class="newsletter-checkbox-group">
+              <label for="privacy-news">
+                <input type="checkbox" id="privacy-news" name="privacy" required>
+                Accetto la privacy policy
+              </label>
+            </div>
+            <p>Potrai annullare l'iscrizione in qualsiasi momento direttamente dalla mail.</p>
+          </fieldset>
+        </div>
+        <div class="newsletter-submit">
+          <button type="submit">Iscriviti Ora</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="services" id="servizi">
+    <div class="container">
+      <h2 class="section-title align-left">Servizi per gli Sportivi</h2>
+      <dl class="service-list">
+        <dt>Personal Shopper Sportivo</dt>
+        <dd>Consulenza telefonica gratuita per scegliere l'attrezzatura più adatta ai tuoi obiettivi.</dd>
+        <dt>Test dei Prodotti</dt>
+        <dd>Noleggio di articoli selezionati per provarli sul campo prima dell'acquisto definitivo.</dd>
+        <dt>Laboratorio Tecnico</dt>
+        <dd>Montaggio biciclette, incordatura racchette e manutenzione attrezzi direttamente in sede.</dd>
+      </dl>
+      <details class="services-details">
+        <summary>Come richiedere assistenza personalizzata</summary>
+        <p>Scrivi a <a href="mailto:consulenze@sportspro.it">consulenze@sportspro.it</a> indicando sport praticato, livello di esperienza e obiettivi.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="testimonials" id="testimonianze">
+    <div class="container">
+      <h2 class="section-title">💬 Cosa dicono i nostri clienti</h2>
+      <div class="testimonial-grid">
+        <blockquote>
+          <p>"Ho acquistato le scarpe da running e sono fantastiche! Comodissime e di ottima qualità. Spedizione velocissima."</p>
+          <footer>— <cite>Marco R., Milano</cite></footer>
+        </blockquote>
+        <blockquote>
+          <p>"Servizio impeccabile, ho ricevuto il pacco in 2 giorni. Il set di manubri è esattamente come descritto. Consigliatissimo!"</p>
+          <footer>— <cite>Laura T., Roma</cite></footer>
+        </blockquote>
+        <blockquote>
+          <p>"La racchetta da tennis è di livello professionale. Ottimo rapporto qualità-prezzo. Tornerò sicuramente ad acquistare."</p>
+          <footer>— <cite>Giovanni F., Torino</cite></footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+</main>
+  <footer id="contatti">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>RetailSPORTS</h3>
+        <p>Il tuo partner per lo sport dal 2010. Qualità, passione e prestazioni.</p>
+        <div class="social-links">
+          <a href="#" title="Facebook">f</a>
+          <a href="#" title="Instagram">📷</a>
+          <a href="#" title="Twitter">🐦</a>
+          <a href="#" title="YouTube">▶</a>
+        </div>
+      </div>
+
+      <div class="footer-section">
+        <h3>Link Utili</h3>
+        <ul>
+                    <li><a href="chi-siamo.html">Chi Siamo</a></li>
+          <li><a href="servizi.html#servizi">Spedizioni e Servizi</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="termini.html">Termini e Condizioni</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Categorie</h3>
+        <ul>
+          <li><a href="categorie.html#calcio">Calcio</a></li>
+          <li><a href="categorie.html#basket">Basket</a></li>
+          <li><a href="categorie.html#running">Running</a></li>
+          <li><a href="categorie.html#fitness">Fitness</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Contatti</h3>
+        <ul>
+          <li>📧 info@sportspro.it</li>
+          <li>📞 +39 02 1234567</li>
+          <li>📍 Via dello Sport 123, Milano</li>
+          <li>⏰ Lun-Sab: 9:00-19:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 - Francesco Chifari - RetailSPORTS Tutti i diritti riservati. | <a href="privacy.html">Privacy Policy</a> | <a href="termini.html">Termini e Condizioni</a></p>
+    </div>
+  </footer>
+</body>
+</html>

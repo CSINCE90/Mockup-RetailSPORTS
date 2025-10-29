@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RetailSPORTS - Il tuo negozio di articoli sportivi online. Abbigliamento, attrezzature e accessori per ogni sport.">
+  <meta name="keywords" content="sport, articoli sportivi, abbigliamento sportivo, attrezzature">
+  <title>RetailSPORTS - Prodotti</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <a href="index.html" class="logo">⚡ RetailSPORTS</a>
+      <nav aria-label="Navigazione principale" class="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="categorie.html">Categorie</a></li>
+          <li><a href="prodotti.html" aria-current="page">Prodotti</a></li>
+          <li><a href="servizi.html">Servizi</a></li>
+                    <li><a href="chi-siamo.html">Chi Siamo</a></li>
+          <li><a href="servizi.html#servizi">Spedizioni e Servizi</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contatti.html">Contatti</a></li>
+        </ul>
+      </nav>
+      <div class="auth-links">
+        <a href="login.html" class="auth-cta">Area Utente</a>
+      </div>
+    </div>
+  </header>
+
+<main id="contenuto-principale" data-product-page>
+  <section class="page-header">
+    <div class="container">
+      <h1>Prodotti in Evidenza</h1>
+      <p>Una selezione curata di articoli ad alte prestazioni per ogni disciplina.</p>
+    </div>
+  </section>
+
+  <section class="products" id="prodotti">
+    <div class="container">
+      <h2 class="section-title">Top della Settimana</h2>
+      <form class="product-filter" data-product-filter>
+        <div class="filter-group">
+          <label for="search-product">Cerca prodotto</label>
+          <input type="search" id="search-product" name="search" placeholder="Cerca per nome" data-filter-search>
+        </div>
+        <div class="filter-group">
+          <label for="filter-category">Categoria</label>
+          <select id="filter-category" name="category" data-filter-category>
+            <option value="all">Tutte le categorie</option>
+            <option value="running">Running</option>
+            <option value="calcio">Calcio</option>
+            <option value="tennis">Tennis</option>
+            <option value="fitness">Fitness</option>
+            <option value="basket">Basket</option>
+            <option value="ciclismo">Ciclismo</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="filter-rating">Valutazione minima</label>
+          <select id="filter-rating" name="rating" data-filter-rating>
+            <option value="0">Tutte</option>
+            <option value="3">Da 3 stelle</option>
+            <option value="4">Da 4 stelle</option>
+            <option value="5">Solo 5 stelle</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="filter-price">Fascia di prezzo</label>
+          <select id="filter-price" name="price" data-filter-price>
+            <option value="all">Tutte</option>
+            <option value="under-50">Sotto €50</option>
+            <option value="50-150">€50 - €150</option>
+            <option value="150-300">€150 - €300</option>
+            <option value="over-300">Oltre €300</option>
+          </select>
+        </div>
+        <div class="filter-actions">
+          <button type="reset" class="btn-small filter-reset">Azzera filtri</button>
+        </div>
+      </form>
+      <p class="filter-count" data-filter-count>6 prodotti disponibili.</p>
+      <p class="filter-empty" data-filter-empty hidden>Nessun prodotto corrisponde ai filtri selezionati.</p>
+      <div class="product-grid">
+        <article class="product-card" data-product-card data-product-id="11111111111111111111111111111111" data-product-name="Scarpe Running Pro X1" data-product-category="running" data-product-rating="5" data-product-price="129.99" data-product-genre="RUNNING" data-product-brand-id="aaaaaaaabbbbbbbbccccccccdddde001" data-product-store-id="99999999999999999999999999999901">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8c2NhcnBlJTIwc3BvcnRpdmV8ZW58MHx8MHx8fDA%3D&fm=jpg&q=60&w=3000" alt="Scarpe da running professionali su sfondo urbano">
+          </div>
+          <div class="product-info">
+            <h3>Scarpe Running Pro X1</h3>
+            <div class="product-rating">★★★★★</div>
+            <p>Scarpe da running professionali con tecnologia ammortizzante avanzata.</p>
+            <p class="product-price">€129,99</p>
+            <button type="button" class="btn-small" data-add-to-cart>Aggiungi al Carrello</button>
+          </div>
+        </article>
+        <article class="product-card" data-product-card data-product-id="22222222222222222222222222222222" data-product-name="Pallone Calcio Official" data-product-category="calcio" data-product-rating="4" data-product-price="39.99" data-product-genre="CALCIO" data-product-brand-id="aaaaaaaabbbbbbbbccccccccdddde002" data-product-store-id="99999999999999999999999999999902">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8c3BvcnR8ZW58MHx8MHx8fDA%3D&fm=jpg&q=60&w=3000" alt="Pallone da calcio ufficiale su campo verde">
+          </div>
+          <div class="product-info">
+            <h3>Pallone Calcio Official</h3>
+            <div class="product-rating">★★★★☆</div>
+            <p>Pallone da calcio professionale, approvato FIFA.</p>
+            <p class="product-price">€39,99</p>
+            <button type="button" class="btn-small" data-add-to-cart>Aggiungi al Carrello</button>
+          </div>
+        </article>
+        <article class="product-card" data-product-card data-product-id="33333333333333333333333333333333" data-product-name="Racchetta Tennis Elite" data-product-category="tennis" data-product-rating="5" data-product-price="189.99" data-product-genre="TENNIS" data-product-brand-id="aaaaaaaabbbbbbbbccccccccdddde003" data-product-store-id="99999999999999999999999999999903">
+          <div class="product-image">
+            <img src="https://plus.unsplash.com/premium_photo-1666913667023-4bfd0f6cff0a?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=774" alt="Racchetta da tennis poggiata su un campo in terra rossa">
+          </div>
+          <div class="product-info">
+            <h3>Racchetta Tennis Elite</h3>
+            <div class="product-rating">★★★★★</div>
+            <p>Racchetta da tennis in grafite, peso 300g.</p>
+            <p class="product-price">€189,99</p>
+            <button type="button" class="btn-small" data-add-to-cart>Aggiungi al Carrello</button>
+          </div>
+        </article>
+        <article class="product-card" data-product-card data-product-id="44444444444444444444444444444444" data-product-name="Set Manubri Regolabili" data-product-category="fitness" data-product-rating="5" data-product-price="249.99" data-product-genre="FITNESS" data-product-brand-id="aaaaaaaabbbbbbbbccccccccdddde004" data-product-store-id="99999999999999999999999999999904">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?auto=format&fit=crop&w=800&q=80" alt="Set di manubri regolabili su pavimento da palestra">
+          </div>
+          <div class="product-info">
+            <h3>Set Manubri Regolabili</h3>
+            <div class="product-rating">★★★★★</div>
+            <p>Set completo di manubri regolabili da 5 a 25 kg.</p>
+            <p class="product-price">€249,99</p>
+            <button type="button" class="btn-small" data-add-to-cart>Aggiungi al Carrello</button>
+          </div>
+        </article>
+        <article class="product-card" data-product-card data-product-id="55555555555555555555555555555555" data-product-name="Canestro Basket Professionale" data-product-category="basket" data-product-rating="4" data-product-price="349.99" data-product-genre="BASKET" data-product-brand-id="aaaaaaaabbbbbbbbccccccccdddde005" data-product-store-id="99999999999999999999999999999905">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1608245449230-4ac19066d2d0?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=774" alt="Canestro professionale illuminato al tramonto">
+          </div>
+          <div class="product-info">
+            <h3>Canestro Basket Professionale</h3>
+            <div class="product-rating">★★★★☆</div>
+            <p>Canestro regolamentare con supporto regolabile in altezza.</p>
+            <p class="product-price">€349,99</p>
+            <button type="button" class="btn-small" data-add-to-cart>Aggiungi al Carrello</button>
+          </div>
+        </article>
+        <article class="product-card" data-product-card data-product-id="66666666666666666666666666666666" data-product-name="Bicicletta Mountain Bike Pro" data-product-category="ciclismo" data-product-rating="5" data-product-price="899.99" data-product-genre="CICLISMO" data-product-brand-id="aaaaaaaabbbbbbbbccccccccdddde006" data-product-store-id="99999999999999999999999999999906">
+          <div class="product-image">
+            <img src="https://plus.unsplash.com/premium_photo-1684820878202-52781d8e0ea9?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8c3BvcnR8ZW58MHx8MHx8fDA%3D&fm=jpg&q=60&w=3000" alt="Mountain bike posizionata su sentiero di montagna">
+          </div>
+          <div class="product-info">
+            <h3>Bicicletta Mountain Bike Pro</h3>
+            <div class="product-rating">★★★★★</div>
+            <p>Mountain bike con telaio in alluminio e sospensioni anteriori.</p>
+            <p class="product-price">€899,99</p>
+            <button type="button" class="btn-small" data-add-to-cart>Aggiungi al Carrello</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="container cart-section" id="carrello">
+    <div class="cart-heading">
+      <h2 class="section-title align-left">Stato del Carrello</h2>
+      <span class="cart-status" data-cart-status>Carrello vuoto</span>
+    </div>
+    <div class="content-card">
+      <p class="cart-notice" data-cart-notice aria-live="polite"></p>
+      <div data-cart-empty>
+        <p>Il tuo carrello è attualmente vuoto. Aggiungi i prodotti che ti ispirano e torna qui per completare l'acquisto in pochi click.</p>
+        <details class="cart-details">
+          <summary>Prodotti consigliati da aggiungere</summary>
+          <ul class="link-list">
+            <li><a href="#prodotti">Scarpe Running Pro X1</a> per spingere le tue sessioni di corsa.</li>
+            <li><a href="#prodotti">Set Manubri Regolabili</a> per allenarti anche a casa.</li>
+            <li><a href="#prodotti">Bicicletta Mountain Bike Pro</a> per le avventure off-road.</li>
+          </ul>
+        </details>
+      </div>
+      <ul class="cart-preview" data-cart-items hidden></ul>
+      <div class="cart-summary" data-cart-summary hidden>
+        <p>Totale provvisorio</p>
+        <p class="cart-total" data-cart-total>€0,00</p>
+      </div>
+      <div class="cart-cta">
+        <button type="button" class="btn-small" data-cart-clear disabled>Svuota carrello</button>
+        <a class="link-secondary" href="#prodotti">Continua gli acquisti</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="offers" id="offerte">
+    <div class="container">
+      <h2 class="section-title">🔥 Offerte Speciali</h2>
+      <p class="section-lead">Approfitta degli sconti attivi fino a esaurimento scorte.</p>
+      <div class="table-wrapper">
+        <table>
+          <caption>Tabella delle offerte attive della settimana</caption>
+          <thead>
+            <tr>
+              <th scope="col">Prodotto</th>
+              <th scope="col">Prezzo Originale</th>
+              <th scope="col">Prezzo Scontato</th>
+              <th scope="col">Sconto</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Scarpe Calcio Pro</td>
+              <td>€149,99</td>
+              <td><strong>€99,99</strong></td>
+              <td>-33%</td>
+            </tr>
+            <tr>
+              <td>Tuta Running Completa</td>
+              <td>€89,99</td>
+              <td><strong>€59,99</strong></td>
+              <td>-33%</td>
+            </tr>
+            <tr>
+              <td>Zaino Sportivo 30L</td>
+              <td>€49,99</td>
+              <td><strong>€29,99</strong></td>
+              <td>-40%</td>
+            </tr>
+            <tr>
+              <td>Bottiglia Termica 1L</td>
+              <td>€24,99</td>
+              <td><strong>€14,99</strong></td>
+              <td>-40%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+  <footer id="contatti">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>RetailSPORTS</h3>
+        <p>Il tuo partner per lo sport dal 2010. Qualità, passione e prestazioni.</p>
+        <div class="social-links">
+          <a href="#" title="Facebook">f</a>
+          <a href="#" title="Instagram">📷</a>
+          <a href="#" title="Twitter">🐦</a>
+          <a href="#" title="YouTube">▶</a>
+        </div>
+      </div>
+
+      <div class="footer-section">
+        <h3>Link Utili</h3>
+        <ul>
+                    <li><a href="chi-siamo.html">Chi Siamo</a></li>
+          <li><a href="servizi.html#servizi">Spedizioni e Servizi</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="termini.html">Termini e Condizioni</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Categorie</h3>
+        <ul>
+          <li><a href="categorie.html#calcio">Calcio</a></li>
+          <li><a href="categorie.html#basket">Basket</a></li>
+          <li><a href="categorie.html#running">Running</a></li>
+          <li><a href="categorie.html#fitness">Fitness</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Contatti</h3>
+        <ul>
+          <li>📧 info@sportspro.it</li>
+          <li>📞 +39 02 1234567</li>
+          <li>📍 Via dello Sport 123, Milano</li>
+          <li>⏰ Lun-Sab: 9:00-19:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 - Francesco Chifari - RetailSPORTS Tutti i diritti riservati. | <a href="privacy.html">Privacy Policy</a> | <a href="termini.html">Termini e Condizioni</a></p>
+    </div>
+  </footer>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
